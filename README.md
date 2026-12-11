@@ -1,75 +1,130 @@
-## Hi there 👋
+<div align="center">
 
-![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
-<p align="center">
-  <img src="https://private-user-images.githubusercontent.com/168954568/352051914-e26d1d6a-30ee-488e-90ca-11b3aa180148.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzE5OTcwMjIsIm5iZiI6MTc3MTk5NjcyMiwicGF0aCI6Ii8xNjg5NTQ1NjgvMzUyMDUxOTE0LWUyNmQxZDZhLTMwZWUtNDg4ZS05MGNhLTExYjNhYTE4MDE0OC5naWY_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjI1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIyNVQwNTE4NDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kMTljZDk2N2FkNTM1ZDY5NmFjY2Q1NTI1Y2YxOWMxM2E3ODdkZmI1M2RhYjY3NzBjYmY4YmI3ZGQyMWRlZTgzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.m0uq9g3mESIVPWdhNricmDobhTBxihNnrDLPOrFhC6I" alt="Description height="1000" width="1000" />   
-</p>
-    
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:b91c1c,100:0d1117&height=190&section=header&text=Ninad%20Gowda&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=I%20break%20web%20apps%20and%20APIs%20so%20nobody%20else%20gets%20to&descAlignY=62&descSize=18" width="100%" alt="Ninad Gowda. I break web apps and APIs so nobody else gets to." />
 
-<h1 align="center">Hi 👋, I'm Ninad Gowda</h1>    
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=EF4444&center=true&vCenter=true&width=640&lines=Penetration+Tester+%40+TTG+Cyber;Bug+bounty+hunter+on+Bugcrowd;NASA+Hall+of+Fame;Building+AI+that+defends+against+AI" alt="Typing animation" /></a>
 
+<br />
 
-<p align="center">A passionate cybersecurity enthusiast and developer inspired by Monkey D Luffy a Character of the Anime One Piece.</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ninad-gowda-0446522a6)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ninadgowda777@gmail.com)
+[![Bugcrowd](https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/)
 
-<p align="center">
-  <a href="https://twitter.com/yourtwitter" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/twitter/follow/yourtwitter?style=social" alt="Twitter Follow" />
-  </a>
-  <a href="https://www.linkedin.com/in/ninad-gowda-0446522a6" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="ninadgowda777@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
----
-🚀 Present Status
-
-- 👉 Still Learning Bug Hunting & Malware Forensics.  
-- 👉 Managing Tech Communities & Content Creator.  
-- 👉 Writing Useful Tools For Myself & Communities.  
-- 👉 Building & Contributing To Open Source Projects.  
-- 👉 Currently Learning Mobile Pentesting & Web3.  
-- 🔄 Updating: Journey to Cybersecurity Specialist.
-
----
-### 🔧 Tech Stack
-
-<p align="center">
-  <img src="https://camo.githubusercontent.com/3fe19c163aa55e7cc726050226cb88434de7bd1929286f3cbd3b6eb13ba102f6/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f427572705f53756974652d4646363633333f7374796c653d666f722d7468652d6261646765266c6f676f3d627572702d737569746526636f6c6f723d303030303030"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-4285F4?style=for-the-badge&logo=kali-linux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-</p>
+</div>
 
 ---
 
-### 📊 GitHub Stats
+Third-year engineering student in Bengaluru (Dayananda Sagar College of Engineering, CSE with IoT, Cybersecurity and Blockchain). I started in a polytechnic diploma, found my first bug there, and haven't stopped since.
 
-<p align="center"> 
-  <img src="https://github-readme-stats.vercel.app/api?username=ninadgowdru&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
+I report vulnerabilities to **20+ global companies** and I'm listed in the Hall of Fame at **NASA, Microsoft, J.P. Morgan, Nokia, IBM, Philips, GEA and Ferrari**. Right now I pentest web apps and APIs for a Canada-based startup, and in my spare time I build ML tools that catch attacks before a human has to.
 
-🏴‍☠️ "I’m gonna be King of the Pirates! So no matter what… I’ll chase my dreams to the end!" – Monkey D. Luffy
+## 🏆 Hall of Fame
 
+| | | | | |
+|:-:|:-:|:-:|:-:|:-:|
+| **NASA**<br/>Letter of Recognition, critical bug | **Microsoft** | **J.P. Morgan** | **Nokia** | **IBM** |
+| **Philips** | **GEA** | **Ferrari** | **LG Electronics**<br/>Appreciation Letter | **Paytm**<br/>Appreciation Letter |
 
+Also an Appreciation Letter from **Ideagen**.
 
-<img src="https://raw.githubusercontent.com/caerlower/caerlower/output/github-contribution-grid-snake.svg"/>
+## 🩸 What my bugs look like
 
+```diff
+# IDOR / BOLA
+- GET /api/invoices/1042 as user 1043 returns user 1042's invoice
++ Every object lookup checks who owns it, not just who is logged in
 
-<!--
-**ninadgowdru/ninadgowdru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# SSRF
+- "Fetch my avatar from this URL" reaches the cloud metadata service
++ Outbound requests go through an allowlist, internal ranges blocked
 
-Here are some ideas to get you started:
+# XSS
+- A profile field renders as HTML in the admin panel
++ Output is encoded where it is rendered, not where it is saved
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Illustrative patterns of what I find, not specific reports.*
+
+## 💼 Experience
+
+**TTG Cyber (Through The Gate Cyber)**, Penetration Tester, Oct 2026 to present\
+Canada-based startup. Pentesting web apps and APIs against OWASP methodology and the Top 10. I validate every finding and write the fix, not just the bug.
+
+**Bugcrowd**, freelance AppSec researcher and bug bounty hunter, 2024 to present\
+Disclosed XSS, IDOR/BOLA, SSRF and sensitive data exposure across multiple programs. Recon with Nmap, Subfinder, Amass, Nuclei and ffuf.
+
+**The Red Users**, cybersecurity intern, Nov to Dec 2024\
+Web security testing and recon to find structural weaknesses.
+
+## 🛡️ Things I built
+
+### [CortexShield AI](https://github.com/ninadgowdru), an immune system for AI apps
+A FastAPI threat detection service with a BERT classifier trained on 50K+ attacks. Built to catch prompt injection, RAG injection and malicious code execution before they reach the model.
+
+```text
+99.9% detection rate on the test set
+```
+
+### [ZoroWAF](https://github.com/ninadgowdru), a web firewall that learns
+A machine learning WAF that detects and mitigates XSS, SQLi and SSRF automatically, instead of relying only on static rules.
+
+### [DarkGuard SOC Simulator](https://github.com/ninadgowdru), a SOC in a box
+Ingests syslog and PCAP logs, labels every event as benign, suspicious or malicious in real time, enriches alerts with MITRE ATT&CK and CVE intel, and shows it all on a live dashboard.
+
+## 🧰 Toolkit
+
+<div align="center">
+
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white)
+![Nuclei](https://img.shields.io/badge/Nuclei-000000?style=for-the-badge&logoColor=white)
+![Semgrep](https://img.shields.io/badge/Semgrep-1A1A1A?style=for-the-badge&logoColor=white)
+![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=for-the-badge&logo=snyk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+</div>
+
+| Area | What I use |
+|---|---|
+| Web and API attacks | XSS, IDOR/BOLA, SSRF, SQLi, RCE, auth bypass |
+| Recon | Subfinder, Amass, httpx, ffuf, Nmap, Nuclei |
+| Code and pipeline | Semgrep, Snyk, SAST/DAST, Secure SDLC |
+| Frameworks | OWASP Top 10, OWASP API Top 10, MITRE ATT&CK |
+
+## 🤝 Open source
+
+Four merged pull requests to the **FLARE** organization.
+
+## 📜 On the record
+
+- NASA Hall of Fame and Letters of Recognition for a critical bug
+- Hall of Fame at Microsoft, J.P. Morgan, Nokia, IBM, Philips, GEA and Ferrari
+- Appreciation Letters from LG Electronics, Paytm and Ideagen
+- Google Cybersecurity Professional Certificate
+- IBM Cybersecurity Analyst
+- Diploma in Computer Science, SDM Polytechnic Ujire, CGPA 9.03
+
+## 🌱 Learning now
+
+Mobile pentesting, Web3 security and malware forensics. I also run tech communities and write tools for them.
+
+## 📊 Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ninadgowdru&show_icons=true&theme=radical&hide_border=true" height="170" alt="GitHub stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ninadgowdru&theme=radical&hide_border=true" height="170" alt="GitHub streak" />
+
+<img src="https://raw.githubusercontent.com/caerlower/caerlower/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+
+<br />
+
+🏴‍☠️ *"I'm gonna be King of the Pirates! So no matter what, I'll chase my dreams to the end!"* Monkey D. Luffy
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:b91c1c,100:0d1117&height=100&section=footer" width="100%" alt="" />
+
+</div>
