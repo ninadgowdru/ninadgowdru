@@ -4,24 +4,37 @@
 
 <img align="left" src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/hunter.svg" width="170" alt="Bug hunter mascot" />
 
-I hunt bugs for a living and for fun. By day I pentest web apps and APIs at TTG Cyber. The rest of the time I'm on Bugcrowd, finding the things developers hoped nobody would look at.
+Penetration tester and bug bounty hunter from Bengaluru. I test web applications and APIs for vulnerabilities, report them responsibly, and write the fix guidance that goes with them.
 
-20+ companies have received valid reports from me, and NASA gave me a Letter of Recognition for a critical bug.
+I've reported valid vulnerabilities to **20+ global companies**, and NASA awarded me a Letter of Recognition for a critical bug.
 
-CSE (IoT, Cybersecurity and Blockchain) at Dayananda Sagar College of Engineering, Bengaluru.
+CSE (IoT, Cybersecurity and Blockchain) at Dayananda Sagar College of Engineering.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ninad-gowda-0446522a6) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ninadgowda777@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ninad-gowda-0446522a6) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ninadgowda777@gmail.com)
 
 <br clear="left" />
 
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/sign-halloffame.svg" width="100%" alt="Hall of Fame" />
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/marquee-hof.svg" width="100%" alt="NASA, Microsoft, J.P. Morgan, Nokia, IBM, Philips, GEA, Ferrari" />
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/marquee-letters.svg" width="100%" alt="Letters of recognition and appreciation: NASA, LG Electronics, Paytm, Ideagen" />
+## Hall of Fame
 
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/sign-recon.svg" width="100%" alt="How I hunt" />
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/terminal.svg" width="100%" alt="Recon pipeline: subfinder, httpx, nuclei" />
+| | | | |
+|:--|:--|:--|:--|
+| **NASA** | **Microsoft** | **J.P. Morgan** | **Nokia** |
+| **IBM** | **Philips** | **GEA** | **Ferrari** |
 
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/sign-bugs.svg" width="100%" alt="The bugs I like" />
+Appreciation letters from LG Electronics, Paytm and Ideagen.
+
+## Experience
+
+**Penetration Tester, TTG Cyber** (Canada) &nbsp;|&nbsp; Oct 2026 to present\
+Web application and API penetration testing following OWASP methodology. I validate each finding and report it with clear remediation guidance.
+
+**Freelance AppSec Researcher, Bugcrowd** &nbsp;|&nbsp; 2024 to present\
+Responsible disclosure to Microsoft, NASA, J.P. Morgan, Ferrari, Nokia, IBM and others. XSS, IDOR/BOLA, SSRF and sensitive data exposure.
+
+**Cybersecurity Intern, The Red Users** &nbsp;|&nbsp; Nov to Dec 2024\
+Web security testing and reconnaissance.
+
+## What I look for
 
 ```diff
 - GET /api/invoices/1042  (logged in as user 1043)  ->  200 OK, someone else's invoice
@@ -29,34 +42,43 @@ CSE (IoT, Cybersecurity and Blockchain) at Dayananda Sagar College of Engineerin
 
 - "Load my avatar from this URL"  ->  the server fetches internal services
 + Outbound requests only go to an allowlist
-
-- A profile field is rendered as HTML in another user's browser
-+ Output is encoded where it is displayed
 ```
 
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/sign-built.svg" width="100%" alt="Things I built" />
+## Projects
 
-<a href="https://github.com/ninadgowdru"><img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/card-cortexshield.svg" width="100%" alt="CortexShield AI" /></a>
-<a href="https://github.com/ninadgowdru"><img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/card-zorowaf.svg" width="100%" alt="ZoroWAF" /></a>
-<a href="https://github.com/ninadgowdru"><img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/card-darkguard.svg" width="100%" alt="DarkGuard SOC Simulator" /></a>
+| Project | What it does |
+|:--|:--|
+| **[CortexShield AI](https://github.com/ninadgowdru)** | Detects prompt injection, RAG injection and malicious code before it reaches an LLM. FastAPI backend with a BERT classifier trained on 50K+ attacks, 99.9% detection on my test set. |
+| **[ZoroWAF](https://github.com/ninadgowdru)** | A machine learning web application firewall that detects and mitigates XSS, SQLi and SSRF. |
+| **[DarkGuard SOC Simulator](https://github.com/ninadgowdru)** | Ingests syslog and PCAP, labels events as benign, suspicious or malicious, enriches them with MITRE ATT&CK and CVE intel, and shows them on a live dashboard. |
 
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/sign-toolkit.svg" width="100%" alt="Toolkit" />
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/toolkit.svg" width="100%" alt="Burp Suite, Nuclei, ffuf, Subfinder, Amass, httpx, Nmap, Semgrep, Snyk, Python, Bash, JavaScript" />
+## Toolkit
 
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/sign-record.svg" width="100%" alt="On the record" />
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-1f2937?style=flat-square&logo=burpsuite&logoColor=white)
+![Nuclei](https://img.shields.io/badge/Nuclei-1f2937?style=flat-square)
+![ffuf](https://img.shields.io/badge/ffuf-1f2937?style=flat-square)
+![Subfinder](https://img.shields.io/badge/Subfinder-1f2937?style=flat-square)
+![Amass](https://img.shields.io/badge/Amass-1f2937?style=flat-square)
+![Nmap](https://img.shields.io/badge/Nmap-1f2937?style=flat-square)
+![Semgrep](https://img.shields.io/badge/Semgrep-1f2937?style=flat-square)
+![Snyk](https://img.shields.io/badge/Snyk-1f2937?style=flat-square&logo=snyk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-1f2937?style=flat-square&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP_Top_10-1f2937?style=flat-square&logo=owasp&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-1f2937?style=flat-square)
 
-- **TTG Cyber**, penetration tester, Oct 2026 to now (OWASP methodology, web apps and APIs)
-- **Bugcrowd**, freelance researcher, 2024 to now (XSS, IDOR/BOLA, SSRF, data exposure)
-- **The Red Users**, cybersecurity intern, Nov to Dec 2024
-- **FLARE**, 4 merged pull requests
-- Google Cybersecurity Professional Certificate, IBM Cybersecurity Analyst
-- Diploma in Computer Science, SDM Polytechnic Ujire, CGPA 9.03
+## Open source and certifications
 
-Learning next: mobile pentesting, Web3 security and malware forensics.
+- **FLARE**: 4 merged pull requests
+- Google Cybersecurity Professional Certificate
+- IBM Cybersecurity Analyst
+
+Currently learning mobile pentesting and Web3 security.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ninadgowdru&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninadgowdru&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" height="165" alt="Top languages" />
 </p>
 
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/divider.svg" width="100%" alt="" />
-<img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/footer.svg" width="100%" alt="I'm gonna be King of the Pirates! Monkey D. Luffy" />
+<p align="center"><sub>"I'm gonna be King of the Pirates!" Monkey D. Luffy</sub></p>
