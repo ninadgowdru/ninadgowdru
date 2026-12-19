@@ -43,13 +43,13 @@ Recognized by global security teams for responsible vulnerability disclosure:
 
 ---
 
-## Methodology & Exploit-to-Fix Playbook
+## Focus Areas
 
-<p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Recon pipeline: subfinder, httpx, nuclei" />
-  <br />
-  <img src="./assets/playbook.svg" width="100%" alt="Exploit-to-Fix Playbook: IDOR/BOLA, SSRF, XSS" />
-</p>
+| Domain | Scope |
+|:--|:--|
+| **Web & API Pentesting** | OWASP methodology, authentication & authorization testing, business logic validation |
+| **Vulnerability Research** | IDOR / BOLA, SSRF, XSS, sensitive data exposure, PoC development & remediation guidance |
+| **Security Engineering** | ML-assisted detection, GraphQL security tooling, SOC telemetry & threat enrichment |
 
 ---
 
