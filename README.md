@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" width="100%" alt="Hi, I'm Ninad. I break web apps and APIs so nobody else gets to." />
 </p>
 
-<img align="left" src="./assets/hunter.svg" width="165" alt="Ninad Gowda - Bug Hunter" />
+<img align="left" src="./assets/wanted.svg" width="185" alt="WANTED: Ninad - Bug Hunter" />
 
 ### Penetration Tester & Application Security Researcher · Bengaluru, India
 
