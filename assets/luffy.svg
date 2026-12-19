@@ -1,0 +1,22 @@
+<svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Straw hat brim (back) -->
+  <ellipse cx="32" cy="28" rx="28" ry="8" fill="#eab308" stroke="#111827" stroke-width="2"/>
+  <!-- Face -->
+  <circle cx="32" cy="39" r="16" fill="#f5cfa8" stroke="#111827" stroke-width="2"/>
+  <!-- Hair -->
+  <path d="M16 34 Q18 24 32 24 Q46 24 48 34 Q44 29 39 32 Q35 28 32 32 Q28 28 25 32 Q20 29 16 34 Z" fill="#111827"/>
+  <!-- Straw hat crown -->
+  <path d="M16 26 Q18 10 32 10 Q46 10 48 26 Z" fill="#facc15" stroke="#111827" stroke-width="2"/>
+  <!-- Iconic red ribbon -->
+  <path d="M16.5 22 Q32 26 47.5 22 L48 26 Q32 30 16 26 Z" fill="#dc2626"/>
+  <!-- Brim front highlight -->
+  <path d="M4 28 Q32 35 60 28" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <circle cx="26" cy="38" r="2.2" fill="#111827"/>
+  <circle cx="38" cy="38" r="2.2" fill="#111827"/>
+  <!-- Scar under left eye -->
+  <path d="M36 43.5 L41 42.5" stroke="#7c2d12" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M38.5 41.8 L38.5 44.2" stroke="#7c2d12" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Grin -->
+  <path d="M24 46 Q32 53 40 46 Z" fill="#ffffff" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

@@ -1,84 +1,93 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/banner.svg" width="100%" alt="Hi, I'm Ninad. I break web apps and APIs so nobody else gets to." />
+  <img src="./assets/banner.svg" width="100%" alt="Hi, I'm Ninad. I break web apps and APIs so nobody else gets to." />
 </p>
 
-<img align="left" src="https://raw.githubusercontent.com/ninadgowdru/ninadgowdru/main/assets/hunter.svg" width="170" alt="Bug hunter mascot" />
+<img align="left" src="./assets/hunter.svg" width="165" alt="Ninad Gowda - Bug Hunter" />
 
-Penetration tester and bug bounty hunter from Bengaluru. I test web applications and APIs for vulnerabilities, report them responsibly, and write the fix guidance that goes with them.
+### Penetration Tester & Application Security Researcher · Bengaluru, India
 
-I've reported valid vulnerabilities to **20+ global companies**, and NASA awarded me a Letter of Recognition for a critical bug.
+I specialize in offensive web application and API security testing - uncovering high-impact vulnerabilities, validating exploit paths, and partnering with engineering teams through clear, actionable remediation guidance.
 
-CSE (IoT, Cybersecurity and Blockchain) at Dayananda Sagar College of Engineering.
+- **20+ Global Disclosures** - Valid security vulnerabilities responsibly reported across enterprise targets
+- **NASA Letter of Recognition** - Awarded for identifying and reporting a critical security vulnerability
+- **Education** - CSE (IoT, Cybersecurity & Blockchain) at Dayananda Sagar College of Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ninad-gowda-0446522a6) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ninadgowda777@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ninad-gowda-0446522a6)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ninadgowda777@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ninadgowdru)
 
 <br clear="left" />
 
-## Hall of Fame
+---
 
-| | | | |
-|:--|:--|:--|:--|
-| **NASA** | **Microsoft** | **J.P. Morgan** | **Nokia** |
-| **IBM** | **Philips** | **GEA** | **Ferrari** |
+## Security Recognition & Hall of Fame
 
-Appreciation letters from LG Electronics, Paytm and Ideagen.
+Recognized by global security teams for responsible vulnerability disclosure:
+
+| Hall of Fame | Formal Recognition & Appreciation |
+|:--|:--|
+| **NASA** · **Microsoft** · **J.P. Morgan** · **Nokia** | **NASA** - Letter of Recognition *(Critical Finding)* |
+| **IBM** · **Philips** · **GEA** · **Ferrari** | **LG Electronics**, **Paytm**, **Ideagen** - Appreciation Letters |
+
+---
 
 ## Experience
 
-**Penetration Tester, TTG Cyber** (Canada) &nbsp;|&nbsp; Oct 2026 to present\
-Web application and API penetration testing following OWASP methodology. I validate each finding and report it with clear remediation guidance.
+**Penetration Tester** - **TTG Cyber** *(Canada)* · `Oct 2026 – Present`
+- Execute web application and API penetration tests aligned with **OWASP** methodology.
+- Validate exploitability of every finding and deliver clear, developer-ready remediation guidance.
 
-**Freelance AppSec Researcher, Bugcrowd** &nbsp;|&nbsp; 2024 to present\
-Responsible disclosure to Microsoft, NASA, J.P. Morgan, Ferrari, Nokia, IBM and others. XSS, IDOR/BOLA, SSRF and sensitive data exposure.
+**Freelance Application Security Researcher** - **Bugcrowd** · `2024 – Present`
+- Disclosed valid security vulnerabilities to **Microsoft, NASA, J.P. Morgan, Ferrari, Nokia, IBM**, and others.
+- Focus areas include **XSS**, **IDOR / BOLA**, **SSRF**, and **Sensitive Data Exposure**.
 
-**Cybersecurity Intern, The Red Users** &nbsp;|&nbsp; Nov to Dec 2024\
-Web security testing and reconnaissance.
+---
 
-## What I look for
-
-```diff
-- GET /api/invoices/1042  (logged in as user 1043)  ->  200 OK, someone else's invoice
-+ The server checks who owns the object, not just who is logged in
-
-- "Load my avatar from this URL"  ->  the server fetches internal services
-+ Outbound requests only go to an allowlist
-```
-
-## Projects
-
-| Project | What it does |
-|:--|:--|
-| **[CortexShield AI](https://github.com/ninadgowdru)** | Detects prompt injection, RAG injection and malicious code before it reaches an LLM. FastAPI backend with a BERT classifier trained on 50K+ attacks, 99.9% detection on my test set. |
-| **[ZoroWAF](https://github.com/ninadgowdru)** | A machine learning web application firewall that detects and mitigates XSS, SQLi and SSRF. |
-| **[DarkGuard SOC Simulator](https://github.com/ninadgowdru)** | Ingests syslog and PCAP, labels events as benign, suspicious or malicious, enriches them with MITRE ATT&CK and CVE intel, and shows them on a live dashboard. |
-
-## Toolkit
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-1f2937?style=flat-square&logo=burpsuite&logoColor=white)
-![Nuclei](https://img.shields.io/badge/Nuclei-1f2937?style=flat-square)
-![ffuf](https://img.shields.io/badge/ffuf-1f2937?style=flat-square)
-![Subfinder](https://img.shields.io/badge/Subfinder-1f2937?style=flat-square)
-![Amass](https://img.shields.io/badge/Amass-1f2937?style=flat-square)
-![Nmap](https://img.shields.io/badge/Nmap-1f2937?style=flat-square)
-![Semgrep](https://img.shields.io/badge/Semgrep-1f2937?style=flat-square)
-![Snyk](https://img.shields.io/badge/Snyk-1f2937?style=flat-square&logo=snyk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-1f2937?style=flat-square&logo=gnubash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP_Top_10-1f2937?style=flat-square&logo=owasp&logoColor=white)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-1f2937?style=flat-square)
-
-## Open source and certifications
-
-- **FLARE**: 4 merged pull requests
-- Google Cybersecurity Professional Certificate
-- IBM Cybersecurity Analyst
-
-Currently learning mobile pentesting and Web3 security.
+## Methodology & Exploit-to-Fix Playbook
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ninadgowdru&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninadgowdru&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" height="165" alt="Top languages" />
+  <img src="./assets/terminal.svg" width="100%" alt="Recon pipeline: subfinder, httpx, nuclei" />
+  <br />
+  <img src="./assets/playbook.svg" width="100%" alt="Exploit-to-Fix Playbook: IDOR/BOLA, SSRF, XSS" />
 </p>
 
-<p align="center"><sub>"I'm gonna be King of the Pirates!" Monkey D. Luffy</sub></p>
+---
+
+## Featured Projects
+
+| Project | Domain & Stack | Overview |
+|:--|:--|:--|
+| **[GraphQL Exploiter](https://github.com/ninadgowdru/graphql)** | `API Security` · `Electron` · `Node.js` · `D3.js` | Cross-platform desktop and portable GraphQL security testing suite featuring a CORS-free request workbench, automated 4-phase vulnerability scanner, manual exploit modules, and a force-directed schema visualizer. |
+| **[ZoroWAF](https://github.com/ninadgowdru/ZoroWAF)** | `AppSec` · `Python` · `FastAPI` · `scikit-learn` | Hybrid machine learning and deterministic Layer-7 Web Application Firewall built to detect and mitigate **SQLi**, **XSS**, **SSRF**, **CMDi**, and **Path Traversal** in real time with an anti-evasion normalizer. |
+| **[DarkGuard SOC Simulator](https://github.com/ninadgowdru/DarkGuard_SOC_Simulator)** | `SecOps` · `Python` · `MITRE ATT&CK` | SOC simulation platform that ingests **syslog** and **PCAP** telemetry, classifies events (`benign`, `suspicious`, `malicious`), enriches alerts with **MITRE ATT&CK** and **CVE** intelligence, and displays them on a live dashboard. |
+
+---
+
+## Technical Toolkit
+
+| Category | Tools, Languages & Frameworks |
+|:--|:--|
+| **Offensive & Recon** | ![Burp Suite](https://img.shields.io/badge/Burp_Suite-161b22?style=flat-square&logo=burpsuite&logoColor=ef4444) ![Nuclei](https://img.shields.io/badge/Nuclei-161b22?style=flat-square&logoColor=ef4444) ![ffuf](https://img.shields.io/badge/ffuf-161b22?style=flat-square) ![Subfinder](https://img.shields.io/badge/Subfinder-161b22?style=flat-square) ![Amass](https://img.shields.io/badge/Amass-161b22?style=flat-square) ![httpx](https://img.shields.io/badge/httpx-161b22?style=flat-square) ![Nmap](https://img.shields.io/badge/Nmap-161b22?style=flat-square) |
+| **AppSec & Standards** | ![Semgrep](https://img.shields.io/badge/Semgrep-161b22?style=flat-square&logo=semgrep&logoColor=ef4444) ![Snyk](https://img.shields.io/badge/Snyk-161b22?style=flat-square&logo=snyk&logoColor=ef4444) ![SAST & DAST](https://img.shields.io/badge/SAST_%26_DAST-161b22?style=flat-square) ![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-161b22?style=flat-square&logo=owasp&logoColor=ef4444) ![OWASP API Top 10](https://img.shields.io/badge/OWASP_API_Top_10-161b22?style=flat-square) ![Secure SDLC](https://img.shields.io/badge/Secure_SDLC-161b22?style=flat-square) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-161b22?style=flat-square) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=ef4444) ![Bash](https://img.shields.io/badge/Bash-161b22?style=flat-square&logo=gnubash&logoColor=ef4444) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=ef4444) |
+
+---
+
+## Open Source, Certifications & Education
+
+- **Open Source:** **FLARE** - 4 merged pull requests
+- **Certifications:** Google Cybersecurity Professional Certificate · IBM Cybersecurity Analyst
+- **Education:** B.E. in CSE (IoT, Cybersecurity & Blockchain), Dayananda Sagar College of Engineering · Diploma in Computer Science, SDM Polytechnic Ujire *(CGPA: 9.03)*
+- **Currently Exploring:** Mobile Application Pentesting · Web3 Security
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ninadgowdru&show_icons=true&bg_color=0d1117&title_color=f87171&icon_color=ef4444&text_color=d1d5db&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninadgowdru&layout=compact&bg_color=0d1117&title_color=f87171&text_color=d1d5db&hide_border=true" height="165" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="./assets/luffy.svg" width="28" height="28" align="absmiddle" alt="Luffy" />
+  &nbsp;<sub><i>"I'm gonna be King of the Pirates!" - Monkey D. Luffy</i></sub>
+</p>
