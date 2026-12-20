@@ -4,7 +4,7 @@
 
 <img align="left" src="./assets/wanted.svg" width="185" alt="WANTED: Ninad - Bug Hunter" />
 
-### Penetration Tester & Application Security Researcher · Bengaluru, India
+### Penetration Tester & Application Security Researcher
 
 I specialize in offensive web application and API security testing - uncovering high-impact vulnerabilities, validating exploit paths, and partnering with engineering teams through clear, actionable remediation guidance.
 
