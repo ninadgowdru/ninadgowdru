@@ -83,7 +83,6 @@ Recognized by global security teams for responsible vulnerability disclosure:
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ninadgowdru&show_icons=true&bg_color=0d1117&title_color=f87171&icon_color=ef4444&text_color=d1d5db&hide_border=true" height="165" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninadgowdru&layout=compact&bg_color=0d1117&title_color=f87171&text_color=d1d5db&hide_border=true" height="165" alt="Top languages" />
 </p>
 
