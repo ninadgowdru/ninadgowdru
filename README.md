@@ -73,11 +73,10 @@ Recognized by global security teams for responsible vulnerability disclosure:
 
 ---
 
-## Open Source, Certifications & Education
+## Open Source, Certifications
 
 - **Open Source:** **FLARE** - 4 merged pull requests
 - **Certifications:** Google Cybersecurity Professional Certificate · IBM Cybersecurity Analyst
-- **Education:** B.E. in CSE (IoT, Cybersecurity & Blockchain), Dayananda Sagar College of Engineering · Diploma in Computer Science, SDM Polytechnic Ujire *(CGPA: 9.03)*
 - **Currently Exploring:** Mobile Application Pentesting · Web3 Security
 
 ---
