@@ -10,7 +10,6 @@ I specialize in offensive web application and API security testing - uncovering 
 
 - **20+ Global Disclosures** - Valid security vulnerabilities responsibly reported across enterprise targets
 - **NASA Letter of Recognition** - Awarded for identifying and reporting a critical security vulnerability
-- **Education** - CSE (IoT, Cybersecurity & Blockchain) at Dayananda Sagar College of Engineering
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ninad-gowda-0446522a6)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ninadgowda777@gmail.com)
